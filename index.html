@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+// Hotmart: copia o anuncio (UTM) para SRC e SCK, que o checkout usa como origem da venda
+(function(){try{var u=new URL(location.href),p=u.searchParams,c=function(k){return(p.get(k)||'').split('|')[0].trim().replace(/[^A-Za-z0-9_-]+/g,'_').slice(0,60)};var ad=c('utm_content'),r=[c('utm_campaign'),ad,c('utm_term')].filter(Boolean).join('-').slice(0,120);if(ad&&!p.get('src'))p.set('src',ad);if(r&&!p.get('sck'))p.set('sck',r);if(u.href!==location.href)history.replaceState(history.state,'',u.href)}catch(e){}})();
+</script>
     <title>Baraja YO SOY de la Prosperidad — 79 cartas para desbloquear el dinero</title>
     <meta name="description" content="Baraja YO SOY de la Prosperidad: 79 cartas de afirmaciones para desbloquear el dinero, en el celular o para imprimir. 2 minutos al día." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
